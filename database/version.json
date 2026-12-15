@@ -1,12 +1,12 @@
 {
-  "version": 35,
+  "version": 36,
   "schemaVersion": 1,
   "date": "2026-12-15",
   "file": "track-data.db",
-  "sha256": "534e7992e72d4f6a01c6c225ef2dc22aaafa9d60f27266e2704c9a58fc60d65f",
+  "sha256": "0d693441fb52390c6bf4e260c6d05490529d4a8efc5bc11b4f187adf68f6fa18",
   "size": 2605056,
   "notes": {
-    "nl": "Ronde 35: tijdelijke naamwijziging voor herlaadtest (route 100, sectie 4114).",
-    "en": "Round 35: temporary label change to test live reload (route 100, section 4114)."
+    "nl": "Ronde 36: oorspronkelijke spoornnaam hersteld; dezelfde spoorgegevens als r33.",
+    "en": "Round 36: original track label restored; same track data as r33."
   }
 }
