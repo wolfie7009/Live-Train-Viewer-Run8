@@ -1,12 +1,12 @@
 {
-  "version": 36,
+  "version": 37,
   "schemaVersion": 1,
   "date": "2026-12-15",
   "file": "track-data.db",
-  "sha256": "0d693441fb52390c6bf4e260c6d05490529d4a8efc5bc11b4f187adf68f6fa18",
-  "size": 2605056,
+  "sha256": "9584aaed0db21fe09de276f16cd66907b3dfadc014fdf3610f1e828519435bdb",
+  "size": 2736128,
   "notes": {
-    "nl": "Ronde 36: oorspronkelijke spoornnaam hersteld; dezelfde spoorgegevens als r33.",
-    "en": "Round 36: original track label restored; same track data as r33."
+    "nl": "Ronde 37: Barstow–Yermo voltooid; 561 nieuwe benoemde spoorsecties.",
+    "en": "Round 37: Barstow–Yermo completed; 561 newly mapped track sections."
   }
 }
