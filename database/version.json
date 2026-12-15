@@ -1,12 +1,12 @@
 {
-  "version": 34,
+  "version": 35,
   "schemaVersion": 1,
   "date": "2026-12-15",
   "file": "track-data.db",
-  "sha256": "da12b805ce0e84f1c21ed446191402652751bd3e84872531287dbdb07ddb34d5",
+  "sha256": "534e7992e72d4f6a01c6c225ef2dc22aaafa9d60f27266e2704c9a58fc60d65f",
   "size": 2605056,
   "notes": {
-    "nl": "Ronde 34: test van de database-updater zonder herstart. Zelfde spoorgegevens als r33.",
-    "en": "Round 34: database hot-update test. Same track data as r33."
+    "nl": "Ronde 35: tijdelijke naamwijziging voor herlaadtest (route 100, sectie 4114).",
+    "en": "Round 35: temporary label change to test live reload (route 100, section 4114)."
   }
 }
