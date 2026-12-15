@@ -3,10 +3,10 @@
   "schemaVersion": 1,
   "date": "2026-12-15",
   "file": "track-data.db",
-  "sha256": "2de3e808442418043604ba9dbe185079bfc9a7b5dae562a1fbeab0bf8f44c4a6",
+  "sha256": "da12b805ce0e84f1c21ed446191402652751bd3e84872531287dbdb07ddb34d5",
   "size": 2605056,
   "notes": {
-    "nl": "Ronde 33: Arvin/Oak Creek, Mojave Sub, Needles Sub, Trona en Barstow/Yermo uitgebreid. 7.931 actieve spoorsecties; bestaande dispatcherposities behouden.",
-    "en": "Round 33: expanded Arvin/Oak Creek, Mojave Sub, Needles Sub, Trona and Barstow/Yermo. 7,931 active track sections; existing dispatcher positions retained."
+    "nl": "Ronde 34: test van de database-updater zonder herstart. Zelfde spoorgegevens als r33.",
+    "en": "Round 34: database hot-update test. Same track data as r33."
   }
 }
