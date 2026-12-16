@@ -1,12 +1,12 @@
 {
-  "version": 37,
+  "version": 38,
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "file": "track-data.db",
-  "sha256": "9584aaed0db21fe09de276f16cd66907b3dfadc014fdf3610f1e828519435bdb",
-  "size": 2736128,
+  "sha256": "2fd905bf3270b6e1a32dcbd5abbeeca8c8689782a83d70d9f32ac343bed60161",
+  "size": 3235840,
   "notes": {
-    "nl": "Ronde 37: Barstow–Yermo voltooid; 561 nieuwe benoemde spoorsecties.",
-    "en": "Round 37: Barstow–Yermo completed; 561 newly mapped track sections."
+    "nl": "Ronde 38: Bakersfield voltooid; Cajon en San Bernardino uitgebreid met industriesporen; Seligman V3 met industrie- en dispatcherlocaties toegevoegd.",
+    "en": "Round 38: Bakersfield completed; Cajon and San Bernardino expanded with industry tracks; Seligman V3 industry and dispatcher locations added."
   }
 }
