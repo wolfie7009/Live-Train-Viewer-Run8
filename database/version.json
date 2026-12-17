@@ -1,12 +1,12 @@
 {
-  "version": 38,
+  "version": 39,
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "file": "track-data.db",
-  "sha256": "2fd905bf3270b6e1a32dcbd5abbeeca8c8689782a83d70d9f32ac343bed60161",
-  "size": 3235840,
+  "sha256": "ab065e6d226700ad3f47b4fc61b49345b2e8232c31baf57750e27f18fa773932",
+  "size": 3579904,
   "notes": {
-    "nl": "Ronde 38: Bakersfield voltooid; Cajon en San Bernardino uitgebreid met industriesporen; Seligman V3 met industrie- en dispatcherlocaties toegevoegd.",
-    "en": "Round 38: Bakersfield completed; Cajon and San Bernardino expanded with industry tracks; Seligman V3 industry and dispatcher locations added."
+    "nl": "Ronde 39: Cajon Sub voltooid (707/707 ketens); netto 1.580 extra actieve benoemde spoorsecties sinds r38.",
+    "en": "Round 39: Cajon Sub completed (707/707 chains); net increase of 1,580 active named track sections since r38."
   }
 }
