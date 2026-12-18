@@ -1,12 +1,12 @@
 {
-  "version": 39,
+  "version": 40,
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "file": "track-data.db",
-  "sha256": "ab065e6d226700ad3f47b4fc61b49345b2e8232c31baf57750e27f18fa773932",
-  "size": 3579904,
+  "sha256": "af79063f6baf7e5765c85d388b2492e64fecc1df07b3386daabc1138e923bcb1",
+  "size": 4194304,
   "notes": {
-    "nl": "Ronde 39: Cajon Sub voltooid (707/707 ketens); netto 1.580 extra actieve benoemde spoorsecties sinds r38.",
-    "en": "Round 39: Cajon Sub completed (707/707 chains); net increase of 1,580 active named track sections since r38."
+    "nl": "Ronde 40: San Bernardino Sub voltooid (1.570/1.570 ketens); netto 2.844 extra actieve benoemde spoorsecties sinds r39 en 12 bestaande sectielabels bijgewerkt.",
+    "en": "Round 40: San Bernardino Sub completed (1,570/1,570 chains); net increase of 2,844 active named track sections since r39 and 12 existing section labels updated."
   }
 }
