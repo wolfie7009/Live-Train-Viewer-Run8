@@ -1,12 +1,12 @@
 {
-  "version": 43,
+  "version": 44,
   "schemaVersion": 1,
   "date": "2026-12-19",
   "file": "track-data.db",
-  "sha256": "b95d12d12ac33ce21c0f6e1a2f40d65e0e61a60580fe0d23287efaf6413fb2ea",
-  "size": 5136384,
+  "sha256": "e80093edf6ee2f10f8be0157ea075fff5628ae1ecf009b5dca2c7b1b5307270e",
+  "size": 5443584,
   "notes": {
-    "nl": "Ronde 43: Fresno/Modesto (route 340) voltooid (846/846 ketens, 158 hoofdspoorketens uitgesloten). 2.201 extra actieve benoemde spoorsecties; 14 wisselreferenties en 1 uitgesloten off-map-sectie blijven niet-actief in review. Valley Transload en Modesto Lumber gescheiden en gecorrigeerd. Eerdere routes ongewijzigd.",
-    "en": "Round 43: Fresno/Modesto (route 340) completed (846/846 chains, 158 mainline chains excluded). 2,201 additional active named track sections; 14 turnout references and 1 excluded off-map section remain inactive in review. Valley Transload and Modesto Lumber separated and corrected. Previous routes unchanged."
+    "nl": "Ronde 44 (test): expliciete yardindelingen, sectiekoppelingen en referentielengtes. 41 yards, 706 sporen (4.126 secties); r43-spoornamen ongewijzigd.",
+    "en": "Round 44 (test): explicit yard catalogue, section membership and reference lengths. 41 yards, 706 tracks (4,126 sections); r43 track labels unchanged."
   }
 }
