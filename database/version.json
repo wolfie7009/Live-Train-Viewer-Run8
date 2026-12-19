@@ -1,12 +1,12 @@
 {
-  "version": 42,
+  "version": 43,
   "schemaVersion": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "file": "track-data.db",
-  "sha256": "51cb530f8e128bb1a0d3378833e3b924a696bcbc6d7cea15d6a3da2884d795a9",
-  "size": 4595712,
+  "sha256": "b95d12d12ac33ce21c0f6e1a2f40d65e0e61a60580fe0d23287efaf6413fb2ea",
+  "size": 5136384,
   "notes": {
-    "nl": "Ronde 42: UP Fresno Sub South voltooid (285/285 ketens, 75 hoofdspoorketens uitgesloten). 832 extra actieve benoemde spoorsecties; 7 wisselreferenties blijven niet-actief in review. Eerdere routes ongewijzigd. Fresno/Modesto (route 340) volgt later.",
-    "en": "Round 42: UP Fresno Sub South completed (285/285 chains, 75 mainline chains excluded). 832 additional active named track sections; 7 turnout references remain inactive in review. Previous routes unchanged. Fresno/Modesto (route 340) will follow later."
+    "nl": "Ronde 43: Fresno/Modesto (route 340) voltooid (846/846 ketens, 158 hoofdspoorketens uitgesloten). 2.201 extra actieve benoemde spoorsecties; 14 wisselreferenties en 1 uitgesloten off-map-sectie blijven niet-actief in review. Valley Transload en Modesto Lumber gescheiden en gecorrigeerd. Eerdere routes ongewijzigd.",
+    "en": "Round 43: Fresno/Modesto (route 340) completed (846/846 chains, 158 mainline chains excluded). 2,201 additional active named track sections; 14 turnout references and 1 excluded off-map section remain inactive in review. Valley Transload and Modesto Lumber separated and corrected. Previous routes unchanged."
   }
 }
