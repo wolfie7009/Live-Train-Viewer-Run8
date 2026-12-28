@@ -1,12 +1,12 @@
 {
-  "version": 47,
+  "version": 48,
   "schemaVersion": 1,
   "date": "2026-12-28",
   "file": "track-data.db",
-  "sha256": "2ac2a335ff8712d77faa15ea5786f2500d6b6ddd2c37126b03b42d20e016e299",
-  "size": 5943296,
+  "sha256": "4a99ada7c8973e3de98fd80f684e57e135eebd2d5b2501227c331256678aff51",
+  "size": 6774784,
   "notes": {
-    "nl": "Spoornaam bij GRN op de Bakersfield Sub aangepast van Lower Track naar Track (vier secties).",
-    "en": "Renamed Lower Track to Track at GRN on the Bakersfield Sub (four sections)."
+    "nl": "Pennsylvania toegevoegd met NS Pittsburgh Line East (route 290), 88 yardsporen op 8 locaties en 109 dispatcherposities. Inclusief regiokoppelingen voor Pennsylvania en SouthernCA. Spoornamen en lengtes zijn deels afgeleid uit de spoortekening.",
+    "en": "Added Pennsylvania with NS Pittsburgh Line East (route 290), 88 yard tracks at 8 locations and 109 dispatcher positions. Includes route mappings for Pennsylvania and SouthernCA. Some track names and lengths are inferred from the track diagram."
   }
 }
