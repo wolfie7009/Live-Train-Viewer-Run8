@@ -1,12 +1,12 @@
 {
-  "version": 48,
+  "version": 49,
   "schemaVersion": 1,
   "date": "2026-12-28",
   "file": "track-data.db",
-  "sha256": "4a99ada7c8973e3de98fd80f684e57e135eebd2d5b2501227c331256678aff51",
+  "sha256": "e00e1e8c3780561b9a093094cdf17aadbd8273f42d060a05ceca32e2581887d4",
   "size": 6774784,
   "notes": {
-    "nl": "Pennsylvania toegevoegd met NS Pittsburgh Line East (route 290), 88 yardsporen op 8 locaties en 109 dispatcherposities. Inclusief regiokoppelingen voor Pennsylvania en SouthernCA. Spoornamen en lengtes zijn deels afgeleid uit de spoortekening.",
-    "en": "Added Pennsylvania with NS Pittsburgh Line East (route 290), 88 yard tracks at 8 locations and 109 dispatcher positions. Includes route mappings for Pennsylvania and SouthernCA. Some track names and lengths are inferred from the track diagram."
+    "nl": "NS Pittsburgh Line East bijgewerkt voor de nieuwe Run8-spoorgegevens. Werk deze route via Run8 Updater bij en scan opnieuw. De oude routeversie vereist R48.",
+    "en": "Updated NS Pittsburgh Line East for the revised Run8 track database. Update the route via Run8 Updater and rescan. The previous route build requires R48."
   }
 }
