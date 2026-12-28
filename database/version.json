@@ -1,12 +1,12 @@
 {
-  "version": 44,
+  "version": 47,
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-28",
   "file": "track-data.db",
-  "sha256": "e80093edf6ee2f10f8be0157ea075fff5628ae1ecf009b5dca2c7b1b5307270e",
-  "size": 5443584,
+  "sha256": "2ac2a335ff8712d77faa15ea5786f2500d6b6ddd2c37126b03b42d20e016e299",
+  "size": 5943296,
   "notes": {
-    "nl": "Ronde 44 (test): expliciete yardindelingen, sectiekoppelingen en referentielengtes. 41 yards, 706 sporen (4.126 secties); r43-spoornamen ongewijzigd.",
-    "en": "Round 44 (test): explicit yard catalogue, section membership and reference lengths. 41 yards, 706 tracks (4,126 sections); r43 track labels unchanged."
+    "nl": "Spoornaam bij GRN op de Bakersfield Sub aangepast van Lower Track naar Track (vier secties).",
+    "en": "Renamed Lower Track to Track at GRN on the Bakersfield Sub (four sections)."
   }
 }
