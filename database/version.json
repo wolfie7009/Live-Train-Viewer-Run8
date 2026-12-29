@@ -1,12 +1,12 @@
 {
-  "version": 49,
+  "version": 50,
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "file": "track-data.db",
-  "sha256": "e00e1e8c3780561b9a093094cdf17aadbd8273f42d060a05ceca32e2581887d4",
-  "size": 6774784,
+  "sha256": "416969ad7f15a4fcbd49236981b8e4cd1f6341c4b9608e627d582200c5431a33",
+  "size": 6762496,
   "notes": {
-    "nl": "NS Pittsburgh Line East bijgewerkt voor de nieuwe Run8-spoorgegevens. Werk deze route via Run8 Updater bij en scan opnieuw. De oude routeversie vereist R48.",
-    "en": "Updated NS Pittsburgh Line East for the revised Run8 track database. Update the route via Run8 Updater and rescan. The previous route build requires R48."
+    "nl": "Pennsylvania volgt de Depotserver-industriecodes en locals. Yardnummers blijven behouden. Vereist de bijgewerkte Pittsburgh Line East. De actieve Config.ind bepaalt de bediening.",
+    "en": "Pennsylvania now uses Depotserver industry tags and locals. Yard numbers are preserved. Requires the updated Pittsburgh Line East. The active Config.ind determines industry service."
   }
 }
