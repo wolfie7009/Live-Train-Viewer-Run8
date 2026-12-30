@@ -1,12 +1,12 @@
 {
-  "version": 51,
+  "version": 52,
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "file": "track-data.db",
-  "sha256": "a057124dd9cd415fa6942b81d6c496f395fb67e4ddcfd95d2e5bac85e49aa637",
-  "size": 6762496,
+  "sha256": "f48dd05a16cf582148d1c3df23966376144e48dc4b9a93de5f405d54a5c39e7a",
+  "size": 7073792,
   "notes": {
-    "nl": "Industries herkent nu ook HRS_Southeast, GulfCoast, NorthernCA, SelkirkRegion en route 291 in Pennsylvania. Geen nieuwe yardsporen.",
-    "en": "Industries now recognizes HRS_Southeast, GulfCoast, NorthernCA, SelkirkRegion and route 291 in Pennsylvania. No new yard tracks."
+    "nl": "Pennsylvania | NS South Fork Secondary (291). 1448 benoemde secties en 7 sporen bij Shade Creek Mine in Yard Overview. Indeling afgeleid uit de spoorkaart en geometrie.",
+    "en": "Pennsylvania | NS South Fork Secondary (291). 1448 named sections and 7 Shade Creek Mine tracks in Yard Overview. Track assignments inferred from diagram and geometry."
   }
 }
