@@ -1,12 +1,12 @@
 {
-  "version": 52,
+  "version": 53,
   "schemaVersion": 1,
   "date": "2026-12-30",
   "file": "track-data.db",
-  "sha256": "f48dd05a16cf582148d1c3df23966376144e48dc4b9a93de5f405d54a5c39e7a",
-  "size": 7073792,
+  "sha256": "c6f1b959fe8d4aa2e510c478ab112619d7a8437584b6be52b35a32443f189e7b",
+  "size": 8560640,
   "notes": {
-    "nl": "Pennsylvania | NS South Fork Secondary (291). 1448 benoemde secties en 7 sporen bij Shade Creek Mine in Yard Overview. Indeling afgeleid uit de spoorkaart en geometrie.",
-    "en": "Pennsylvania | NS South Fork Secondary (291). 1448 named sections and 7 Shade Creek Mine tracks in Yard Overview. Track assignments inferred from diagram and geometry."
+    "nl": "Gulf Coast | NS AGS South (280). 6.658 benoemde secties en 216 sporen in Yard Overview. Lengtes op basis van spoorgeometrie. Namen met ~ zijn voorlopig.",
+    "en": "Gulf Coast | NS AGS South (280). 6,658 named sections and 216 tracks in Yard Overview. Lengths based on track geometry. Names marked ~ are provisional."
   }
 }
