@@ -1,12 +1,12 @@
 {
-  "version": 53,
+  "version": 55,
   "schemaVersion": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "file": "track-data.db",
-  "sha256": "c6f1b959fe8d4aa2e510c478ab112619d7a8437584b6be52b35a32443f189e7b",
-  "size": 8560640,
+  "size": 13807616,
+  "sha256": "e2acf832e564ea96b5ea33a9d3fa30aeba59ccaba94f805a0381b5d3fe658148",
   "notes": {
-    "nl": "Gulf Coast | NS AGS South (280). 6.658 benoemde secties en 216 sporen in Yard Overview. Lengtes op basis van spoorgeometrie. Namen met ~ zijn voorlopig.",
-    "en": "Gulf Coast | NS AGS South (280). 6,658 named sections and 216 tracks in Yard Overview. Lengths based on track geometry. Names marked ~ are provisional."
+    "nl": "Sporen en voertuigen in één database",
+    "en": "Integrated track and vehicle database"
   }
 }
